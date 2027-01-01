@@ -1037,3 +1037,14 @@
   categories:
   - Claude Managed Agents
   - Agent Patterns
+- title: 'Resilient tool-use loops: handling every Messages API stop_reason'
+  description: Build a bounded Messages API tool loop that safely handles tool_use
+    batches, server-side pause_turn continuations, max_tokens tool truncation, context-window
+    compaction, and refusals without corrupting conversation history.
+  path: tool_use/resilient_stop_reason_tool_loop.ipynb
+  authors:
+  - IgorGanapolsky
+  date: '2027-01-01'
+  categories:
+  - Tools
+  - Agent Patterns
